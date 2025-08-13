@@ -1,0 +1,86 @@
+/**
+ * You can edit, run, and share this code.
+ * play.kotlinlang.org
+ */
+
+// Docuemtnacion para cosas más interesantes
+// https://kotlinlang.org/docs/control-flow.html#ranges
+
+fun main() {
+    var arreglo: List<Int> = listOf(2, 3, 4, 5, 6);
+    var arreglo_rapido: Array<Int> = arrayOf(1, 2, 3, 4, 5);
+    var continuar_ejecucion_del_juego = true
+    
+    var edad = 10;
+    
+    /*
+    if(edad > 20){
+        print("Mayor de edad")
+    }
+    else if (edad > 14){
+        print("No es mayor de edad pero si adolescente")
+    }
+     else if (edad > 10){
+        print("No es mayor de edad pero si adolescente")
+    }
+    else{
+        print("no es mayor de edad")
+    }
+    
+    
+    while(continuar_con_ejecucion_del_juego){
+        if(respuesta_usuario == "salir"){
+            continuar_con_ejecucion_del_juego = false
+        }
+        
+    }
+    
+        
+    while(true){
+        if(respuesta_usuario == "salir"){
+			break
+        }
+        
+    }
+    */
+    
+    /*
+    for(numero in arreglo_rapido){
+        println("El numero es ${numero}")
+    }
+    */
+    /*
+    var entrada = "opcion a";
+    
+    when(entrada){
+        "salir" -> {
+            print("El usuario escrbio salir")
+        }
+        
+        "opcion a", "opcion b" -> {
+            //Codigo a ejecutar
+        }
+        else -> {
+            println("Esta linea se ejecuta de forma automatica")
+        }
+    }
+    */
+    
+    // PRimero debemos seleccionar y almacenar un numero aleatorio del rango valido(0, 100)
+    // crteamos y almacenamos la variable de intentos, inicia en 0
+    // Despues damos las instrucciones al usuario del juego
+    // Aqui inicia nuestro game loop
+    // Pedimos un numero entre el rango valido
+    // Validamos que sea un numero
+    // Validamos que este dentro del rango
+    // Validar si acerto al numero aleatorio
+    // 			Si es el numero, idnicamos que ganos
+    // 			indicamos la cantidad de intentos 
+    // 			Finalizamos el game loop
+    
+    // Indicamos si es mayor o menor al numero aleatorio
+    // Aumentamos los intentos en 1
+    // Imprimimos si es mayor o no y la cantidad de intentos
+    // Repetimos el game loop hasta que el usuario acierte.
+    
+}
