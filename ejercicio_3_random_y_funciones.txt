@@ -1,0 +1,35 @@
+
+fun main(){
+    var respuesta = validar_numero_de_entrada();
+  
+    print("Tu numero fue: ${respuesta}");
+}
+
+fun validar_numero_de_entrada(): Int{
+    var respuesta: String? = null;
+    var respuesta_valida: Int? = null;
+    
+    print("Por favor introduce un numero sin punto decimal");
+    
+    while(true){
+        respuesta = readlnOrNull();
+        
+        if(respuesta == null){
+            println("No se que intentaste hacer, por favor vuelve a intentarlo");
+            continue
+        }
+        
+        respuesta_valida = respuesta!!.toIntOrNull();
+        
+        if(respuesta_valida == null){
+            println("Eso que introdujiste no lo puedo leer como numero, por favor intenta con los caracteres 1, 2, 3, 4..");
+        }
+        else {
+            return respuesta_valida!!;
+        }
+        
+    }
+    
+    return 0;
+}
+
